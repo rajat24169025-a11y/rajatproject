@@ -1,0 +1,131 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+#heading{
+    color:white;
+   background-color: ;
+   /* border: 2px solid black; */
+    
+   
+   font-size: 70px;
+
+}
+#nav1{
+font-size: 60px;
+display: flex;
+gap: 40px;
+display: flex;
+justify-content: end;
+
+
+}
+a{
+    text-decoration: none;
+    color:;
+}
+
+
+
+#navlist{
+    width: 100%;
+    margin: 10%;
+    margin-left: 10px;
+    margin-right: 20px;
+    padding: 0;
+    list-style-type: none ;
+    display: flex;
+    /* justify-content: space-between; */
+    justify-content: space-between;
+
+}
+
+.navcontainer{
+    width: 100vw;
+    height: 130px;
+    /* background-color: antiquewhite; */
+    background: #4d9dbd;
+background: linear-gradient(90deg, rgba(77, 157, 189, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    display: flex;
+    justify-content: space-around;
+align-items: center;
+}
+
+.container{
+    height: 100vw;
+    width: 100vw;
+    overflow-x: none;
+    /* display: flex; */
+    background-color: bisque;
+
+}
+
+
+.fotterbox{
+    background-color: aqua;
+    border: 2px solid black;
+    border-radius: 10px;
+    font-size: large;
+    width: 100%;
+    text-align: centre;
+    height: 100;
+    font-size: 2rem;
+    display: flex;
+    justify-content: center;
+}
+.containtbox{
+    width:70%;
+    /* isse margin centre me allign ho jaayega */
+    margin: auto; 
+    /* border: 2px solid black; */
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    padding: 30px;
+    box-shadow: 1px 1px 30px black;
+    border-radius: 20px;
+
+   
+}
+
+.iteam{
+    display: flex;
+    justify-content: space-around;
+}
+.leftbox{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+.leftbox h2{
+    font-size: 2rem;
+}
+
+
+
+/* #image1{
+    display: flex;
+    border-radius: 40pxpx;
+} */
+
+.sample{
+    font-size: 25px;
+}
+.sample2{
+    font-size: 25px;
+}
+
+#image1{
+    border-radius: 30px;
+    
+}
+ 
+#imge1:hover{
+    transform: scale(1.2px);
+}
